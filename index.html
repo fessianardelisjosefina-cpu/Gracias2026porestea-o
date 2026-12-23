@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Un encuentro para recordar | Capilla San Antonio de Padua</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<main class="page">
+  <header class="brand"><span class="seal">✦</span><span>CAPILLA SAN ANTONIO DE PADUA <small>MATORRALES</small></span></header>
+  <section class="stage" aria-label="Audiovisual Un encuentro para recordar">
+    <div class="paper-glow"></div>
+    <div id="visual" class="visual">
+      <img id="still" src="assets/images/GP010233.webp" alt="Pañuelo de la capilla frente a la fachada">
+      <video id="clip" playsinline preload="metadata"></video>
+      <div class="shade"></div>
+      <div class="copy" id="copy"><p class="eyebrow">CAPILLA SAN ANTONIO DE PADUA · MATORRALES</p><h1>Un encuentro<br><em>para recordar</em></h1><p class="sub">Un camino compartido. Una emoción que permanece.</p></div>
+      <div class="grain"></div>
+    </div>
+    <div class="controls">
+      <button id="play" class="play" aria-label="Reproducir">▶</button>
+      <div class="track-wrap"><div class="time"><span id="current">00:00</span><span>04:01</span></div><input id="seek" type="range" min="0" max="241" step=".1" value="0" aria-label="Posición de reproducción"><div class="progress"><span id="bar"></span></div></div>
+      <button id="mute" class="sound" aria-label="Silenciar música">♫</button>
+    </div>
+    <p class="hint" id="hint">Presioná reproducir para comenzar el recorrido.</p>
+  </section>
+  <footer><span>UN ENCUENTRO PARA RECORDAR</span><span>Un recuerdo de fe y comunidad</span></footer>
+</main>
+<audio id="music" src="assets/audio/alma-misionera.mp3" preload="auto"></audio>
+<audio id="original" src="assets/audio/voces-originales-papa.mp3" preload="auto"></audio>
+<script src="script.js"></script>
+</body></html>
